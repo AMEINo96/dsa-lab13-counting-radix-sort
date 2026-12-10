@@ -201,7 +201,7 @@ int main() {
     srand(555912);
     vector<int> data(n);
     for (int& x : data) x = randomInt32();
-    cout << "BENCHMARK: n=100000, seed=555912, clock() CPU ms\n";
+    cout << "BENCHMARK: n=100000, seed=555912, clock() ms\n";
     cout << "method,digit_passes,partitions,time_ms,check\n";
     cout << fixed << setprecision(3);
     auto expected = data;

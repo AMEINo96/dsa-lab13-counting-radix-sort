@@ -131,7 +131,7 @@ int main() {
     ok = testCase("All equal", {{7,5},{3,5},{9,5},{1,5},{4,5}}) && ok;
     ok = testCase("Very large range", {{1,1000000},{2,-1000000},
                                       {3,0},{4,-1000000}}) && ok;
-    cout << "BENCHMARK: same random input, seed=555912, clock() CPU ms\n";
+    cout << "BENCHMARK: same random input, seed=555912, clock() ms\n";
     cout << "n,counting_ms,insertion_ms,check\n" << fixed << setprecision(3);
     srand(555912);
     for (int n : {1000,10000,100000}) {
